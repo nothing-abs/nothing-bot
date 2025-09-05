@@ -1,22 +1,34 @@
 # nothing_bot.py
-class NothingBot:
-    def __init__(self):
-        self.name = "NothingBot"
+# Author: Nothing Labs
+# Description: A mysterious bot that responds with... nothing.
 
-    def respond(self, command):
-        messages = [
-            "nothing.",
-            "welcome to nothing",
-            "life = null",
-            "lost in nothing",
-            "loading… nothing"
-        ]
-        import random
-        return random.choice(messages)
+import random
 
-if __name__ == "__main__":
-    bot = NothingBot()
-    print("NothingBot is online. Type anything:")
-    while True:
-        cmd = input(">> ")
-        print(bot.respond(cmd))
+responses = [
+    "nothing.",
+    "welcome to nothing",
+    "enter nothing",
+    "exit = nothing",
+    "U are nothing",
+    "game over = nothing",
+    "no hope, only nothing",
+    "nothing inside",
+    "life = null",
+    "no way out",
+    "glitch into nothing",
+    "delete all",
+    "nothing speaks",
+    "white noise",
+    "lost in nothing",
+    "loading… nothing",
+    "nothing forever"
+]
+
+print("NothingBot is online. Type anything:")
+
+while True:
+    user_input = input(">> ")
+    if user_input.lower() in ["quit", "exit"]:
+        print("Goodbye… nothing.")
+        break
+    print(random.choice(responses))
